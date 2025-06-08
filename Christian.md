@@ -124,6 +124,32 @@ Deze week heb ik weer verder gewerkt aan mijn designen. Ik heb samen met Joost h
 
 ### Code
 
+
+```js
+const weddingText = document.querySelector(".wedding-text");
+const chars = weddingText.textContent.split("");
+weddingText.textContent = ""; // Clear original
+
+chars.forEach(char => {
+  const span = document.createElement("span");
+  span.textContent = char;
+  span.style.opacity = 0;
+  weddingText.appendChild(span);
+});
+gsap.to(".wedding-text span", {
+  opacity: 1,
+  ease: "none",
+  stagger: 0.05,
+  scrollTrigger: {
+    trigger: ".scene-2-wedding",
+    start: "top top",          
+    end: "+=400vh",
+    scrub: true,
+    // markers: true
+  }
+});
+```
+
 ## Week 5
 
 ### Leerdoelen Progressie
