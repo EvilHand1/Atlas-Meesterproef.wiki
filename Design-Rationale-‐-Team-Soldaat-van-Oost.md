@@ -47,38 +47,38 @@ Een website waarin je vanuit een digitale straat (homepagina) een huis kunt aank
     * Beroepen, gezinsstructuur en gebeurtenissen worden per scène visueel gemaakt.
     * Eindigt met deportatie, en in sommige gevallen overleving.
 
-####Waarom dit werkt
+#### Waarom dit werkt
 We creëren een persoonlijke, rustige maar doeltreffende ervaring. Je leert één familie echt kennen. Dat maakt indruk en werkt beter dan een archief vol losse namen.
 
-###⚙️ Uitleg van de Code
+### ⚙️ Uitleg van de Code
 We bouwen dit project zo dynamisch mogelijk op, zodat het makkelijk is om in de toekomst meer verhalen toe te voegen. Vandaar dat we ook een versie hebben waarbij we een generiek begin en einde hebben. 
 
-####Technische keuzes:
+#### Technische keuzes:
 * Frontend: gebouwd met liquid, css & javascript.
 * Design: Figma voor de schetsen, illustrator voor de SVG's en CSS. We gebruiken een zwart-wit kleurenpalet dat past bij het thema.
 * Animatie: Animaties bij het verhaal, om er zo veel mogelijk een levend verhaal van te maken. Wij denken dat dit echt iets toevoegt aan de impact van het verhaal
 * CMS / Data: we gebruiken een headless CMS en halen data op via een API.
 * Responsiveness: We hebben zo goed mogelijk geprobeerd de website responsive te maken, echter was dit voor de animatie pagina niet altijd even makkelijk.
 
-###🧾 Verantwoording van keuzes
+### 🧾 Verantwoording van keuzes
 We hebben bewust gekozen om niet te veel te willen vertellen. De kracht zit in het klein houden van het verhaal en het visueel sterk maken.
 
-####Alternatieven die we overwogen
+#### Alternatieven die we overwogen
 * Tijdlijnen met meerdere verhalen naast elkaar.
 * Alles in één grote kaart.
 * Interactieve dataweergave met filters en zoekfuncties.
 
-####Waarom we dit niet doen
+#### Waarom we dit niet doen
 * Te complex voor de doelgroep.
 * Te afstandelijk.
 * Leidt af van de persoonlijke lading van het verhaal.
 
-####Wat er eventueel nog kan
+#### Wat er eventueel nog kan
 * Meer verhalen toevoegen zodra de basis staat.
 * Geluidsfragmenten toevoegen (bijv. een kloppende deur).
 * Verbinding maken met fysieke plekken via QR-codes.
 
-###📎 Bijlagen / Extra’s
+### 📎 Bijlagen / Extra’s
 
 
 
