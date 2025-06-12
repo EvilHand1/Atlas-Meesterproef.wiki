@@ -78,7 +78,6 @@ We hebben bewust gekozen om niet te veel te willen vertellen. De kracht zit in h
 * Geluidsfragmenten toevoegen (bijv. een kloppende deur).
 * Verbinding maken met fysieke plekken via QR-codes.
 
-### 📎 Bijlagen / Extra’s
 
 
 
