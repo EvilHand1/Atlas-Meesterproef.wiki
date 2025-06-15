@@ -3,7 +3,8 @@
 ## Leerdoelen
 *Leerdoel 1: Designs om kunnen zetten naar html en css.*
 
-Tijdens deze minor moest ik veel designen en ik heb daar nog moeite mee. Met de meesterproef wil ik deel zijn van het design proces, maar voornamelijk focussen op die designs kunnen vertalen naar html en css. Tijdens de hackaton maakte Stijn een design en hij kon die zo vertalen naar code talen, en ik vind dat een handige skill om te hebben.
+Tijdens deze minor moest ik veel designen en ik heb daar nog moeite mee. 
+Met de meesterproef wil ik deel zijn van het design proces, maar voornamelijk focussen op die designs kunnen vertalen naar html en css. Tijdens de hackaton maakte Stijn een design en hij kon die zo vertalen naar code talen, en ik vind dat een handige skill om te hebben.
 
 *Leerdoel 2: Hulp vragen aan docenten*
 
