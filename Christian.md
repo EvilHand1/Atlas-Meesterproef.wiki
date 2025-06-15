@@ -54,7 +54,7 @@ Deze week heb ik geprobeerd te werken aan mijn design leerdoel. Ik kreeg de taak
 
 Dit zijn de punten die ik had opgeschreven voor de meeting:
 * Ik heb geen idee wat ik hiermee moet.
-* Ik kan de animaties voor me zien.
+* Ik kan de niet animaties voor me zien.
 * Er mist iets van een achtergrond/ gelaagdheid en ik weet niet wat hier past en ik kan het me niet voorstellen.
 
 Het complete gesprek kan ik me natuurlijk niet herinneren, maar ik heb wel notities gemaakt en er zijn ook wat punten bij me gebleven:
@@ -69,11 +69,12 @@ https://www.youtube.com/watch?v=AXpxZMRM1EY&list=PLb32e0wkowzllMonHKE0H2VWbg-ADr
 
 https://youtu.be/tKCORDK0IZU?si=eeCSSq8CSuFuRmnb
 
-https://youtu.be/CASPWJUsHPM?si=erZmPJZMrtfoKv5D[Version 1](https://codepen.io/TheDevHand/pen/oggrBeE)
+https://youtu.be/CASPWJUsHPM?si=erZmPJZMrtfoKv5D
 
 ## Feedback docenten
 
 Zoals hierboven al staat beschreven heb ik hulp gevraagd aan Vasilis voor mijn design leerdoel en waar ik mee bezig was. Maar de dag ervoor had ik een feedback gesprek met Syd en daaruit kwam dat zij ons idee onemotioneel vond met allemaal zwarte silhouetten en dat andere dat misschien ook vinden. Ze had ook een paar andere puntjes zoals:
+
 * zorg ervoor dat alle plaatjes consistent zijn
 * speel misschien met tekst grootte
 * gebruik misschien echte fotos via het stadsarchief
@@ -85,6 +86,7 @@ Zoals hierboven al staat beschreven heb ik hulp gevraagd aan Vasilis voor mijn d
 Mijn taak deze week waas om ons design te vertalen naar code. Eerst volgde ik het design en daaruit kwam de eerste versie, en daarna heb ik zelf een tweede versie gemaakt met hoe ik de tekst voor me zag, want ik vond de tekst nog al matig.
 
 [Version 1](https://codepen.io/TheDevHand/pen/oggrBeE)
+
 [Version 2](https://codepen.io/TheDevHand/pen/yyymLoy)
 
 ![First design](https://cdn.discordapp.com/attachments/794364107980931082/1378731440409415882/Schermafbeelding_2025-06-01_154545.png?ex=683dab36&is=683c59b6&hm=515312f86b9174ce2c2282901d337b1507a342a4fe619623def5e66399e8a249&)
@@ -111,24 +113,171 @@ En de plaatjes en tekst hebben classes om ze te stijlen, maar er niks speciaals 
 
 ### Leerdoelen Progressie
 
-Deze week heb ik weer verder gewerkt aan mijn designen. Ik heb samen met Joost het design wat we hadden verder uitgewerkt en gebrainstormed over hoe we de animaties en transities willen doen. We hebben besloten welke font we gaan gebruiken en we zijn daadwerkelijk gaan coderen met de animaties.
+Deze week heb ik weer verder gewerkt aan mijn designen. Ik heb samen met Joost het design wat we hadden verder uitgewerkt en gebrainstormed over hoe we de animaties en transities willen doen. We hebben besloten welke font we gaan gebruiken en we zijn daadwerkelijk gaan coderen met de animaties. Ook ben ik begonnen met mijn leerdoel om GSAP te leren.
 
+
+### Design
+
+Mijn team had het begin en het einde al meer uitgewerkt (zie foto 1 hieronder) dus de taak van mij en Joost was om het vertaal gedetailleerd te vertellen, we moesten hierbij een paar belangrijke beslisingen maken: Hoeveel tekst gaan we erin zetten, welke font gaan we gebruiken, op wie gaan we focussen, wat is een goede achtergrond, de animaties zelf.
+
+FOTO VAN DE EERSTE DESIGN MET HET GOEDE BEGIN EN EINDE
+
+We begonnen bij het font. Ik wou een meer geschreven font, want ik vind dat bij de tijd passen en een "handgeschreven" verhaal komt naar mijn mening beter binnen bij een lezer. Een handschrift is uniek en in mijn hoofd vertaald dat naar een meer persoonlijk verhaal. Ik heb naar redelijk wat fonts gekeken en we zijn uiteindelijk gekomen op het font "Merienda" voor het handgeschreven verhaal en "Noto Serif" voor de titels en de knoppen. 
+
+FOTO VAN HET FONTS TESTEN
+
+Het verhaal van onze site is dat je steeds meer inzoomt. Uiteindelijk kom je op de detail pagina en zoom je in op het huis waarin het verhaal zich afspeelt, maar het verhaal speelt zich niet alleen af in het huis. Ze zijn bijvoorbeeld getrouwd in een synagoge en ze waren aan het onderduiken op een ander adres. We moesten dus beslissen hoe we van scenes zouden veranderen. Voor de trouwerij hebben we besloten om het toch maar in het huis te doen, want het verhaal bij ons begint bij de trouwerij. Ik vond ook dat dat een compleet witte achtergrond niet heel mooi was, hun hadden al een achtergrond toegevoegd. Met mijn eerste versie had ik geëxperimenteerd met het kleuren pallet omdraaien, wit zwart inplaats van zwartwit, maar met mijn versie zag het er niet mooi uit. Joost kwam met het idee om een lamp te hebben die in elke scene er is en die dan uiteindelijk uitgaat als ze worden opgepakt, wat ook het donkere moment in hun verhaal is. Maar toen was de achtergrond dus zwart en met witte foto's, wat met de duiven er goed uitzag maar met de trein niet. Toen hebben we gekeken of de achtergrond grijs kon worden, maar dan was het contrast niet heel goed en zag het er ook niet mooi uit. Dus toen kwam uiteindelijk het idee dat de trein zijn koplamp het scherm weer lichter zou maken.
+
+FOTO VAN DE DONKERE STUKKEN VAN HET DESIGN
+
+We hebben vervolgens besloten voor de lengte van de tekst stukken, we hebben besloten om kleine stukjes tekst te gebruiken zodat de focus meer ligt op de animaties. Daarna was het de animaties bedenken en daadwerkelijk maken.
+
+FOTO VAN LAATSTE DESIGN
 
 ### Code
+
+Het plan was om te beginnen met het inzoomen op het huis, maar daarvoor had ik wel al de layout nodig, dus ik begon met het stylen van de site. Als achtergrond heb ik een gradient toegevoegd van wit naar zwart die begint halverwege het scherm, met nesting heb ik positition absolute op alle children gezet wat mijn code veel korter heeft gemaakt.
+
+
+```css
+.scene-1{
+    position: relative;
+  width: 100dvw;
+  height: 100dvh;
+  overflow: hidden;
+  background: linear-gradient(180deg, rgb(200 200 200) 0%, rgb(200 200 200) 50%, rgba(0, 0, 0, 1) 100%);
+  
+  > * {
+    position: absolute;
+  }
+}
+```
+
+Met het huis wou ik inzoomen op de deur en daarvoor moest ik transform-origin gebruiken. Ik heb ook gewerkt met de z-index zodat alles goed over elkaar ligt.
+
+```css
+.house{
+    width: 15dvw;
+    height: 45dvh;
+    left: 43dvw;
+    transform-origin: bottom center;
+    z-index: 1;
+    top: 20%;
+}
+```
+
+Ik moest ook gsap gaan leren voor de animaties. Hierbij heb ik gebruik gemaakt van een paar dingen. Markers laten zien wanneer een animatie begint en eindigt, pin zorgt ervoor dat de animatie op het scherm gepinnen blijft, pinSpacing zorgt ervoor dat er ruimte blijft tussen de gepinde animatie en de rest van de content. Vervolgens heb ik de animaties gemaakt van de eerste scene, wat heel veel code was.
+```js
+ScrollTrigger.create({
+  trigger: ".scene-1",
+  start: "top top",
+  end: "+=250",
+  pin: true,
+  pinSpacing: true
+});
+
+gsap.to(".house", {
+ scale:20,
+  y: () => window.innerHeight - 200,
+  scrollTrigger: {
+    trigger: ".house",
+    start: 100,
+    end: 250,
+    scrub: true,
+  }
+});
+```
+
+Toen ik de animaties had ging ik testen hoe responsive het was, en het was totaal niet responsive, dus ik ging kijken naar gsap matchmedia. Het werkt ongeveer hetzelfde als in css, je gebruikt namelijk ook een mediaquerie, alleen dan in javascript. Maar deze oplossing werkte niet heel goed, want hij zoomde op elk scherm op een ander punt in. De rest van de animaties heb ik kunnen oplossing door de grote van de images te veranderen in css, maar he inzoomen van het huis bleef kapot. Dit is uiteindelijk opgelost door het niet in te laten zoomen op het de deur, maar op het center van het huis, wat toevallig een raam is, dus dat kwam er goed uit te zien.
+
+
+```js
+let mm = gsap.matchMedia();
+
+mm.add("(max-width: 600px)", () => {
+
+  let tl = gsap.timeline({
+  scrollTrigger: {
+    trigger: '.house',
+    start: 100,
+    end: 250,
+    scrub: true
+  }
+  });
+  
+  tl.to(".house",{
+        scale: 20,
+    y: () => window.innerHeight + 600
+        })
+})
+```
+
+
+
+[versie 1](https://codepen.io/TheDevHand/pen/NPqqjVR)
+
 
 ## Week 4
 
 ### Leerdoelen Progressie
 
+Deze week heb ik voornamelijk gewerkt aan mijn derde leerdoel, GSAP leren. Ook heb ik weer vragen gesteld aan docenten.
+
 ### Feedback docenten
 
+Deze week hadden we weer feedback gesprekken met de docenten dus ik had een paar vragen voorbereid. Ik heb voornamelijk feedback gevraagd voor de animaties of ze goed liepen en niet te snel of te langzaam. Aan Vasilis had ik gevraagd of het inzoomen realistisch genoeg was, qua wat er gebeurd met de achtergrond. Het antwoord wat ik kreeg was wel nuttig, namelijk dat de gebruiker dat helemaal niet opvalt, de gebruiker gaat niet letten op de kleine details de wolken te snel of the langzaam bewegen.
+
+Aan Syd vroeg ik hoe ik de animaties zou kunnen opleuken en de grootste feedback die zij gaf was om de tekst te animeren, iets wat ik wel al van plan was te doen maar nog niet de tijd voor had genomen. Ze gaf me ook verschillende sites die scrollytelling gebruiken, iets waar ik inspiratie vandaan kon halen.
+
+[awwards.com](https://www.awwwards.com/sites/the-dj-the-war-crimes)
+
+[defundtigraygenocide](https://defundtigraygenocide.org/)
+
+[view master](https://theviewmasters.com/)
+
+[ruformat](https://ruformat.ru/76en)
+
+Van Sanne kreeg ik weer te horen dat ons idee te generiek was, en hij gaf mij het idee om een generiekere versie te bedenken en op te schrijven, maar dat we het niet hoefde uit te werken. Dit heb ik meegenomen naar mijn team.
+
+
 ### Code
+
+Ik gebruikte niet gsap timeline, omdat ik daar nog niet naar gekeken had. Maar toen ik naar Joost zijn code keek was het vele malen korter dan die van mij en toen heb ik mijn code ook omgezet om de timeline te gebruiken. Hij maaktte ook gebruik van scrub, wat de animaties vloeiender laat lopen en dat gebruik ik nu ook. In de gsap tiemline zelf heb je duration voor de lengte van de animatie en een delay die er standaard inzit om te zeggen wanneer in de timeline de animatie moet afspelen.
+
+```js
+let tlScene1 = gsap.timeline({
+  scrollTrigger: {
+    trigger: ".scene-1",
+  start: "top top",
+  end: "+=800vh",
+  pin: true,
+  pinSpacing: true,
+  scrub: 2,
+  }
+})
+  
+tlScene1
+.to(".adress", { y: "-100vh", duration: 1}, 0)
+.to(".family",{ y: "-100vh", duration: 1}, 0)
+.to(".cloud-1",{ x: "50vw", duration: 1}, 0)
+.to(".cloud-2",{ x: "50vw", duration: 1}, 0)
+.to(".cloud-3",{ x: "-5vw", duration: 1}, 0)
+.to(".skyline-1",{ x: "-100vw", y: "25vh", scale: .1, duration: 3}, .2)
+.to(".skyline-2",{ x: "100vw", y: "25vh", scale: .1, duration: 3}, .2)
+.to(".tree-1",{ x: "-250vw", scale: 10, duration: 3}, .2)
+.to(".tree-2",{ x: "250vw", scale: 10, duration: 3}, .2)
+.to(".bike", { x: "-175vw", scale: 20, duration: 3}, .2)
+.to(".house", { scale: 50, duration: 3}, .2)
+.to(".scene-1-transition", {opacity: 1, }, 1)
+```
+
+Ik wou de tekst animeren, specifiek ik wou het laten verschijnen alsof het geschreven was, letter voor letter. Ik wist niet hoe ik dit zou kunnen doen, dus ik vroeg het aan chatGPT en die gaf me deze versie. De code pakt de tekst en haalt het uit elkaar karakter voor karakter om het vervolgens in een span te zetten.
 
 
 ```js
 const weddingText = document.querySelector(".wedding-text");
 const chars = weddingText.textContent.split("");
-weddingText.textContent = ""; // Clear original
+weddingText.textContent = "";
 
 chars.forEach(char => {
   const span = document.createElement("span");
@@ -145,15 +294,158 @@ gsap.to(".wedding-text span", {
     start: "top top",          
     end: "+=400vh",
     scrub: true,
-    // markers: true
   }
 });
 ```
+
+Toen ik verder onderzoek deed, kwam ik erachter dat het iets is dat GSAP ook kan doen voor me. Ik kan de tekst opsplitten in characters, maar ook via woorden. Dit loste een bug op waarin de tekst halverwege een woord naar de volgende regel ging. Vervolgens zet ik de tekst via GSAP op opacity 0. En met duration en stagger kan ik de tekst een voor een laten verschijnen binnen een hele korte scroll tijd zodat de tekst compleet verschijnt voordat de volledige animatie scene is afgelopen.
+
+
+```js
+const splitWedding = new SplitText(".wedding-text", { type: "words, chars" });
+gsap.set(splitWedding.chars, { opacity: 0 });
+
+
+.to(
+    splitWedding.chars,
+    {
+      opacity: 1,
+      ease: "none",
+      stagger: 0.005,
+      duration: 0.005,
+    },
+    0
+  );
+
+```
+
+
+In scene 2 zijn er meerdere mini scenes: de bruiloft, de kinderen en de schoonmoeders. Ik wil dat de lamp voor altijd bovenaan in het scherm blijft. Dit doe ik via GSAP pin, maar dit werkte niet compleet, omdat de rest van de scenes door bleven scrollen. Dus alle mini scenes moest ik ook pinnen, maar hierdoor ontstonden meerdere bugs. Dit was op te lossen door position relative te gebruiken op de scenes. Het volgende probleem was dat de animatie in het niks vloog, dus ik voegde een vloer toe, maar de images waren niet op de bodem van de vloer. Ik had hier een ingewikkelde oplossing voor met display flex. Maar later heb ik het verandert naar transform-origin naar bottom center te zetten op de verschillende images.
+
+```css
+/* v1 */
+.ground-level {
+    display: flex; 
+    position: relative;
+    top: 25dvh;
+    left: 50%;
+    flex-direction: row;
+    align-items: flex-end;
+}
+
+/* v2 */
+.bride {
+  position: relative;
+  height: 40dvh;
+  width: auto;
+  left: 40%;
+  top: 35dvh;
+  transform-origin: bottom center;
+}
+```
+
+Voor de animatie wou ik het bruidspaar naar elkaar toe laten lopen, waarna ze samen weg zouden lopen. Hiermee heb ik .from methode gebruikt, dit zorgt ervoor dat ik ze een positie geef in css en deze animatie gaat daar naartoe. Daarna gebruik .to om van die originele positie weg te animeren.
+
+```js
+  .from(".bride", { x: "30vw", duration: 0.4 }, 0)
+  .from(".groom", { x: "-30vw", duration: 0.3 }, 0)
+  .to(".groom", { scaleX: -1, duration: 0.1 }, 0.6)
+  .to(".bride", { x: "-105vw" }, 0.7)
+  .to(".groom", { x: "-105vw" }, 0.7)
+```
+
+[version 2](https://codepen.io/TheDevHand/pen/NPqbbVY?editors=1010)
+
+[version 3](https://codepen.io/TheDevHand/pen/zxGEqdr)
 
 ## Week 5
 
 ### Leerdoelen Progressie
 
+Deze week heb ik voornamelijk gewerkt aan mijn derde leerdoel, GSAP leren. Ook heb ik weer vragen gesteld aan docenten.
+
 ### Feedback docenten
 
+Deze week was het voornamelijk hulp vragen bij de laatste dingen dus ik heb advies gevraagd voor de readme die ik heb geschreven.
+
 ### Code
+
+Deze week heb ik de laatste scene gemaakt en voorderest kleine bugs gefixed. Ik wou meerdere klanten laten verschijnen en dat dan de helft verdwijnt als de tekst dat niet-joden niet meer klanten mochten zijn verschijnt. Ik begon met de klanten laten verschijnen. Origineel deed ik het in groepen van 4, maar dan verschenen ze tegelijkertijd en dat was niet heel mooi. In de tweede versie gebruik ik stagger weer om ze 1 voor 1 te laten verschijnen
+
+```js
+// version 1
+.fromTo(".customer:nth-child(-n+4)", {x:"-150vw"}, {x: 0, duration: 0.3,}, 0)
+.fromTo(".customer:nth-child(n+5)", {x:"-150vw"}, {x: 0, duration: 0.3,}, 0.3)
+.to(".customer:nth-child(n+3)", { scaleX: -1, duration: 0.1 }, 1.7)
+  .set(".customer:nth-child(n+3)", { scaleX: -1, duration: 0.1 }, 1.7)
+.fromTo(".customer:nth-child(n+3)", {x:0}, {x: "-150vw", duration: 0.3,}, 1.8)
+
+// version 2
+
+  .fromTo(
+    ".customer",
+    { x: "-150vw" },
+    { x: 0, duration: 0.3, stagger: { each: 0.2, from: "end" } },
+    0
+  )
+   .to(".customer:nth-child(-n+6)", { scaleX: -1, duration: 0.1 }, 2.2)
+  .set(".customer:nth-child(-n+6)", { scaleX: -1, duration: 0.1 }, 2.2)
+  .fromTo(
+    ".customer:nth-child(-n+6)",
+    { x: 0 },
+    { x: "-150vw", duration: 0.3 },
+    2.8
+  );
+
+```
+
+De tekst wil ik laten invliegen en ik heb meerdere variaties gemaakt. Origineel vloog de tekst naar binnen en bleef niet hangen dus hij scrollde heel snel weer uit het scherm. De animaties zaten in deze versie ook in dezelfde timeline als de klanten.
+
+```js
+gsap
+  .timeline({
+    scrollTrigger: {
+      trigger: ".scene-3",
+      start: "top top",
+      end: "+=800vh",
+      pin: ".ground-4",
+      scrub: 2,
+      markers: true,
+    },
+  })
+.fromTo(".dentist-text-1", {x:"-150vw"}, {
+    x: 0, duration: 0.3,
+  }, 0)
+.fromTo(".dentist-text-2", {x:"-150vw"}, {
+    x: 0, duration: 0.3,
+  }, 0.3)
+.fromTo(".dentist-text-3", {x:"-150vw"}, {
+    x: 0, duration: 0.3,
+  }, .6)
+```
+
+In de nieuwe versie laat ik de tekst verschijnen onder de scene. De tekst pin ik ook en laat hem vervolgens uit beeld vliegen zodat hij niet door de tandarts scene heen gaat. Omdat er maar 1 animatie was in deze timeline weigerde GSAP om de animatie maar een kortere tijd te laten afspelen. Dit heb ik op kunnen lossen door een lege animatie te gebruiken.
+
+```js
+gsap
+  .timeline({
+    scrollTrigger: {
+      trigger: ".scene-3-text-1",
+      start: "top top",
+      end: "+=500dvh",
+      pin: true,
+      scrub: 2,
+      markers: true
+    },
+  })
+.fromTo(".dentist-text-1", {x:"-150vw"}, {
+    x: 0, duration: 0.1,
+  }, 0)
+.to({}, {duration: 0.8})
+.to(".dentist-text-1", {x: "150vw"}, 0.8)
+```
+
+
+[version 3](https://codepen.io/TheDevHand/pen/zxGEqdr)
+
+[version 4](https://codepen.io/TheDevHand/pen/gbpoBrw)
