@@ -9,9 +9,9 @@ Tijdens deze minor moest ik veel designen en ik heb daar nog moeite mee. Met de 
 
 Ik heb redelijk wat moeite met alle code en designen. Ik ben al meer gaan vragen, maar niet aan de docenten maar aan mijn klasgenoten. Voor simpele feedback is dit goed, maar ik heb ook heel vaak dat als ik daadwerkelijk een groot probleem heb ik niet naar de docent durf te stappen, en dit wil ik wel verbeteren.
 
-*Leerdoel 3: Documentatie op een andere manier schrijven*
+*Leerdoel 3: GSAP leren*
 
-De readMe moeten we al het hele semester gebruiken om documentatie te schrijven, maar met de API beoordeling kreeg ik te horen dat ik het niet goed deed. De readMe is bedoelt voor mensen die verder gaan aan dit project, dus ik wil mijn documentatie goed bijhouden en de documentatie op de manier schrijven.
+Wij krijgen dit vak 2 GSAP workshops aangeboden en mijn groepsgenoten willen dit gebruiken in ons project. Origineel was ik het niet van plan om te leren, maar met onze opdracht is dit het perfecte moment. Ik vond het animeren in het vak CSS to the rescue wel leuk en ik heb met HCD ook leuk kunnen animeren. Met het vak API heb ik al geëxperimenteerd met de javascript animation API en nu wil ik ook GSAP leren, zodat ik kan bepalen welke van de drie versies ik nou het fijnst vind om mee te werken.
 
 ## Week 1
 
@@ -32,17 +32,19 @@ Voor het vragenstellen heb ik vragen bedacht voor de debrief en ik heb ook vrage
 
 Deze week was het voornamelijk ideeën bedenken en een klein beetje designen. We hadden allemaal de taak gekregen om een idee te bedenken voor dinsdag. Mijn idee was geïnspireerd door Dungeons and Dragons. Specifiek een dungeon map. Dit soort kaarten kan van alles zijn, waaronder een huis. Mijn idee was om een paar verschillende "verdiepingen" te maken en dat je daarin foto's van de slachtoffers zet, bijvoorbeeld aan de keuken tafel of op bed. Daarna kon je klikken op zo'n foto en kreeg je een stukje verhaal te zien over dat persoon. De standaard dingen zoals de naam en geboorte-/overlijdensdatum. Die detailpagina zag ik voor me als een stukje krant, zoals de bestaande posters er al uit zien naar mijn mening.
 
-![dndHouse](https://miro.com/app/board/uXjVI1rz15I=/?moveToWidget=3458764628218306200&cot=14)
+![DNDHouse](https://github.com/user-attachments/assets/a4db40d2-8664-4ff4-b960-7eacec578ff8)
 
-![Idee1](https://cdn.discordapp.com/attachments/794364107980931082/1378721524529496094/20250601_150629.jpg?ex=683da1fa&is=683c507a&hm=14d52a906c84404aea866817cd71980ec49a1a25b7f47cd205520a5b38b0bdb5&)
+![Idee1](https://github.com/user-attachments/assets/e5f7dcbd-5420-4517-89e3-022f8dd7d85b)
+
 
 Vervolgens kreeg ik de taak om een ideeën board te maken in miro. We hadden een paar ideeën, die van mij, de krant, een timeline. We wouden nog iets wat de hoeveelheid mensen zou kunnen weergeven. De impact van 2800 mensen die zijn vermoord. We keken op het [online Joods monument](https://www.joodsmonument.nl/nl/) en daarin hadden ze allemaal bollen met namen en je kan ook slepen om er meer bij te zien.
 
-![MiroBoard](https://cdn.discordapp.com/attachments/794364107980931082/1378726243926802526/Schermafbeelding_2025-06-01_152502.png?ex=683da660&is=683c54e0&hm=604cde1a41de03542cf57ac80ba100a498c61785a9cb9ae34ea733521bfb55ed&)
+![MiroBoard](https://github.com/user-attachments/assets/882ee9a6-583d-4e84-9874-d179dc586ea1)
+
 
 Met de gedachte van een timeline en een impact achterlaten kreeg ik het idee van een verticale timeline die per maand het totaal aantal slachtoffers liet zijn. Daarnaast zou je per maand, dus elk bolletje, de namen van de slachtoffers zien langskomen in een infinite loop.
 
-![timeline](https://miro.com/app/board/uXjVI1rz15I=/?moveToWidget=3458764628229341758&cot=14)
+![Schermafbeelding 2025-06-01 153906](https://github.com/user-attachments/assets/b2d04065-ff22-42a7-aff9-4d9cb5c7e459)
 
 Uiteindelijk besloten we om verhalen te visualiseren met silhouetten. Ik bracht toen 1 punt op om het herbruikbaar te maken. Namelijk als we 'scenes' op een manier herbruikbaar zouden kunnen maken. Bijvoorbeeld een bruiloft scene, een baby die geboren werd of een familie foto.
 
@@ -65,11 +67,11 @@ Het complete gesprek kan ik me natuurlijk niet herinneren, maar ik heb wel notit
 
 En ik kreeg later op de dag een boek van Vasilis van het eerste jaar. Waarmee ik dus een paar van deze onderwerpen kan afstrepen. Tevens ben ik ook tutorials gaan kijken.
 
-https://www.youtube.com/watch?v=AXpxZMRM1EY&list=PLb32e0wkowzllMonHKE0H2VWbg-ADrfhd&index=45
+[Typography for beginners](https://www.youtube.com/watch?v=AXpxZMRM1EY)
 
-https://youtu.be/tKCORDK0IZU?si=eeCSSq8CSuFuRmnb
+[Colors for beginners](https://www.youtube.com/watch?v=tKCORDK0IZU)
 
-https://youtu.be/CASPWJUsHPM?si=erZmPJZMrtfoKv5D
+[The golden rule](https://www.youtube.com/watch?v=CASPWJUsHPM)
 
 ## Feedback docenten
 
