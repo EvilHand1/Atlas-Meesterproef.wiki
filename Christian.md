@@ -91,7 +91,7 @@ Mijn taak deze week waas om ons design te vertalen naar code. Eerst volgde ik he
 
 [Version 2](https://codepen.io/TheDevHand/pen/yyymLoy)
 
-![First design](https://cdn.discordapp.com/attachments/794364107980931082/1378731440409415882/Schermafbeelding_2025-06-01_154545.png?ex=683dab36&is=683c59b6&hm=515312f86b9174ce2c2282901d337b1507a342a4fe619623def5e66399e8a249&)
+![Schermafbeelding 2025-06-01 154545](https://github.com/user-attachments/assets/238832e3-22e1-4569-864a-55ff772d25d8)
 
 De code is redelijk simpel. De stukken tekst en de plaatjes zitten in verschillende sections.
 
@@ -122,19 +122,21 @@ Deze week heb ik weer verder gewerkt aan mijn designen. Ik heb samen met Joost h
 
 Mijn team had het begin en het einde al meer uitgewerkt (zie foto 1 hieronder) dus de taak van mij en Joost was om het vertaal gedetailleerd te vertellen, we moesten hierbij een paar belangrijke beslisingen maken: Hoeveel tekst gaan we erin zetten, welke font gaan we gebruiken, op wie gaan we focussen, wat is een goede achtergrond, de animaties zelf.
 
-FOTO VAN DE EERSTE DESIGN MET HET GOEDE BEGIN EN EINDE
+![Schermafbeelding 2025-06-14 151906](https://github.com/user-attachments/assets/f67fdad0-abc4-4c43-88c6-1d68573f6cef)
+
 
 We begonnen bij het font. Ik wou een meer geschreven font, want ik vind dat bij de tijd passen en een "handgeschreven" verhaal komt naar mijn mening beter binnen bij een lezer. Een handschrift is uniek en in mijn hoofd vertaald dat naar een meer persoonlijk verhaal. Ik heb naar redelijk wat fonts gekeken en we zijn uiteindelijk gekomen op het font "Merienda" voor het handgeschreven verhaal en "Noto Serif" voor de titels en de knoppen. 
 
-FOTO VAN HET FONTS TESTEN
+![Schermafbeelding 2025-06-14 155403](https://github.com/user-attachments/assets/b474f883-a34b-44d4-b207-0fce715a8c24)
 
 Het verhaal van onze site is dat je steeds meer inzoomt. Uiteindelijk kom je op de detail pagina en zoom je in op het huis waarin het verhaal zich afspeelt, maar het verhaal speelt zich niet alleen af in het huis. Ze zijn bijvoorbeeld getrouwd in een synagoge en ze waren aan het onderduiken op een ander adres. We moesten dus beslissen hoe we van scenes zouden veranderen. Voor de trouwerij hebben we besloten om het toch maar in het huis te doen, want het verhaal bij ons begint bij de trouwerij. Ik vond ook dat dat een compleet witte achtergrond niet heel mooi was, hun hadden al een achtergrond toegevoegd. Met mijn eerste versie had ik geëxperimenteerd met het kleuren pallet omdraaien, wit zwart inplaats van zwartwit, maar met mijn versie zag het er niet mooi uit. Joost kwam met het idee om een lamp te hebben die in elke scene er is en die dan uiteindelijk uitgaat als ze worden opgepakt, wat ook het donkere moment in hun verhaal is. Maar toen was de achtergrond dus zwart en met witte foto's, wat met de duiven er goed uitzag maar met de trein niet. Toen hebben we gekeken of de achtergrond grijs kon worden, maar dan was het contrast niet heel goed en zag het er ook niet mooi uit. Dus toen kwam uiteindelijk het idee dat de trein zijn koplamp het scherm weer lichter zou maken.
 
-FOTO VAN DE DONKERE STUKKEN VAN HET DESIGN
+![Schermafbeelding 2025-06-14 155450](https://github.com/user-attachments/assets/c528a425-7554-4f6c-b8f7-b942c12e69e8)
+
 
 We hebben vervolgens besloten voor de lengte van de tekst stukken, we hebben besloten om kleine stukjes tekst te gebruiken zodat de focus meer ligt op de animaties. Daarna was het de animaties bedenken en daadwerkelijk maken.
 
-FOTO VAN LAATSTE DESIGN
+![Schermafbeelding 2025-06-14 155512](https://github.com/user-attachments/assets/0e2716cf-2fd4-4339-806e-3c7db84b2195)
 
 ### Code
 
