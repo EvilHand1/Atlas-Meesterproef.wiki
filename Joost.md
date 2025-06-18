@@ -164,3 +164,72 @@ ScrollTrigger.create({
 ---
 
 ## Week 4
+
+### Voortgang 
+Deze week stond grotendeels in het teken van het verder uitwerken van de animaties en het visueel maken van het verhaal. Ik ben verder gegaan met het maken van de silhouetten in Illustrator en het omzetten naar SVG’s, zodat ze geschikt zijn voor gebruik in de animaties. Soms was een beeld lastig online te vinden of gewoon niet passend genoeg, dus heb ik ChatGPT gebruikt om gerichte prompts te genereren waarmee ik zelf geschikte visuals kon laten maken die het verhaal versterken. Zo was de trein te cartoonig en heb ik deze door GPT naar een passende laten omzetten.
+
+![image](https://github.com/user-attachments/assets/69068e40-b1ba-4d05-87ea-dcdf97e49d53) 
+
+We hebben ook deze week samen stilgestaan bij de belangrijkste punten die we richting het einde nog wilden aanpakken. Een daarvan was het generieker maken van de structuur van het verhaal, zodat deze later herbruikbaar is. Mischa heeft hiervoor de opzet aangepakt en Christian en ik hebben het begin en einde aangepast zodat die ook in andere verhalen ingezet kunnen worden.
+
+![image](https://github.com/user-attachments/assets/02009af1-bd45-417f-acd7-bd8455f28c58)
+
+Daarnaast heb ik me deze week verder gericht op het technisch uitwerken van de animaties. Hiervoor gebruikte ik timelines en scrub om een vloeiende animatie te maken. Ook dit weer in een codepen zodat ik snel kon experimenteren zonder conflicten met bestaande code.
+
+```js
+let tlCloud = gsap.timeline({
+  scrollTrigger: {
+    trigger: ".train-container",
+    start: "top 80%",
+    end: "top top",
+    scrub: true,
+    // markers: true,
+  }
+});
+
+tlCloud
+  .fromTo(".cloud-1", { opacity: 0, y: 80 }, { opacity: 1, y: -50, duration: 1 }, 0)
+  .fromTo(".cloud-2", { opacity: 0, y: 80 }, { opacity: 1, y: -30, duration: 1 }, 0.2)
+  .fromTo(".cloud-3", { opacity: 0, y: 80 }, { opacity: 1, y: -10, duration: 1 }, 0.4);
+
+let tlTrain = gsap.timeline({
+  scrollTrigger: {
+    trigger: ".train-container",
+    start: "top 80%",
+    end: "top top",
+    scrub: 3,
+    // markers: true,
+  }
+});
+
+tlTrain
+  .to(".scene-3", { backgroundColor: "gray"}, 0)
+  .to(".scene-4", { backgroundColor: "gray"}, 0)
+  .fromTo(".train", { x: "100vw" }, { x: "-100vw" }, 0)
+
+
+ScrollTrigger.create({
+  trigger: ".train-container",
+  start: "bottom 80%",
+  end: "+=100% top",
+  pin: ".cloud-container",
+  pinSpacing: false,
+  // markers: true
+});
+```
+
+### Feedback  
+**Joost – ma 2 juni**  
+- Begin met een goede HTML/CSS basis voordat je gaat animeren.
+- Content is belangrijker dan animatie.
+
+**Vasillis**
+- Zorg dat het generieker word maar behoud het gevoel door bv. sterk te spelen met zwart/wit zoals de lamp die uit gaat.
+
+**Sanne**
+- Laat zien wat wel uitgebreide verhalen zijn zodat die uitgewerkt kunnen worden, 
+2e verhaal generieker.
+
+---
+
+## Week 5
