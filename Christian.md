@@ -359,6 +359,52 @@ Voor de animatie wou ik het bruidspaar naar elkaar toe laten lopen, waarna ze sa
   .to(".groom", { x: "-105vw" }, 0.7)
 ```
 
+Voor de animatie van het gezin wou ik origineel dat het gezin het huis binnenliep om vervolgens de moeder te laten omdraaien en de deur te openen voor de schoonmoeders. Dit was alleen niet handig voor op de telefoon, dus dit heb ik uiteindelijk aangepast naar 2 verschillende scenes.
+
+```js
+gsap
+  .timeline({
+    scrollTrigger: {
+      trigger: ".scene-2-children",
+      start: "top top",
+      end: "+=1400vh",
+      pin: true,
+      scrub: 2,
+      // markers: true
+    },
+  })
+  .set(".woman-1", { scaleX: -1, duration: 0.1 }, 0)
+  .fromTo(".woman-1", { x: "-80vw" }, { x: "0vw", duration: 0.4 }, 0)
+  .from(".child-boy", { x: "-80vw", duration: 0.4 }, 0)
+  .from(".baby", { x: "-80vw", duration: 0.4 }, 0)
+  .from(".man", { x: "-80vw", duration: 0.4 }, 0)
+  .to(
+    splitChildren.chars,
+    {
+      opacity: 1,
+      ease: "none",
+      stagger: 0.0005,
+      duration: 0.0005,
+    },
+    0
+  );
+
+const splitGrandma = new SplitText(".grandma-text", { type: "chars" });
+gsap.set(splitGrandma.chars, { opacity: 0 });
+gsap.timeline({
+  scrollTrigger: {
+    trigger: ".scene-2-grandmas",
+    start: "top top",
+    end: "+=1000vh",
+    pin: true,
+    scrub: 2,
+  }
+})
+.from(".woman-2", { x: "45vw", duration: 0.3 }, 0.1)
+.from(".grandma-1", { x: "-70vw" }, 0.3)
+.to(splitGrandma.chars, {opacity: 1, ease: "none", stagger: 0.0005, duration: 0.0005,},0);
+```
+
 [version 2](https://codepen.io/TheDevHand/pen/NPqbbVY?editors=1010)
 
 [version 3](https://codepen.io/TheDevHand/pen/zxGEqdr)
