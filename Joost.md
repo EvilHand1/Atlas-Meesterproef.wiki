@@ -236,10 +236,3 @@ ScrollTrigger.create({
 
 ### Eindfase & afronding  
 Voor het afronden zijn Christian en ik eerst samen gaan kijken naar het samenvoegen van alle losse onderdelen van de animaties op de detailpagina tot één geheel. Daarna heb ik me gefocust op het controleren van de animaties, het oplossen van bugs, de responsiveness en het verbeteren van enkele visuele details zoals typografie en kleurgebruik, zodat alles goed op elkaar aansluit. Hiervoor heb ik verwezen naar de variabelen die we eerder hadden vastgelegd. Samen met het team hebben we de laatste punten doorgenomen en verwerkt in de eindversie. Tot slot hebben we ook nog gekeken naar wat we nog hadden kunnen doen als we meer tijd hadden gehad, en dit opgenomen in onze design rationale.
-
----
-
-### Reflectie
-
-### Reflectie Leerdoelen
-
