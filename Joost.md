@@ -32,16 +32,13 @@ Op het vlak van leerdoelen heb ik deze week alvast de GitHub opgezet voor ons te
 
 (Later zijn we wel overgestapt naar een andere repository – een clone van het vak API – maar het gaf wel een goede basis om gestructureerd te starten.)
 
-![image](https://github.com/user-attachments/assets/e0b6dd08-040f-4f98-9fd5-2f5370d36eb5)
-![image](https://github.com/user-attachments/assets/e0b6dd08-040f-4f98-9fd5-2f5370d36eb5)
+![github-projects](https://github.com/user-attachments/assets/e0b6dd08-040f-4f98-9fd5-2f5370d36eb5)
 
 
 ### GSAP-workshop  
 Deze week volgde ik ook de eerste GSAP-workshop bij Sanne, die werd gegeven bij FDND. We leerden de basisprincipes zoals .to(), .from() en het gebruik van timelines. De workshop hielp me om de basis goed te begrijpen door een paar oefeningen in een CodePen die al waren opgezet, maar ook doordat we leerden hoe je technieken kunt opzoeken in de GSAP-docs. Dit gaf mij een goede start in hoe we animaties kunnen inzetten voor scrollytelling en visueel betekenisvolle overgangen.
 
-![image](https://github.com/user-attachments/assets/e014eb27-7500-45bb-a5fe-189db7ef6d9b)
-![image](https://github.com/user-attachments/assets/e014eb27-7500-45bb-a5fe-189db7ef6d9b)
-![image](https://github.com/user-attachments/assets/e014eb27-7500-45bb-a5fe-189db7ef6d9b)
+![Gsap-codepen](https://github.com/user-attachments/assets/e014eb27-7500-45bb-a5fe-189db7ef6d9b)
 
 ### Feedback  
 **Ineke – vr 16 mei**  
