@@ -93,3 +93,74 @@ De belangerijkste feedback die ik hier heb meegenomen is het uiterste te nemen w
 ---
 
 ## Week 3
+
+### Voortgang 
+Deze week was een wat kortere week door Hemelvaart, maar stond vooral in het teken van het verder uitwerken en visueel realiseren van de detailpagina met alle animaties daarop. Onze taakverdeling wees erop dat Christian en ik dit zouden oppakken, en vanaf deze week tot het einde hebben we hier samen in overleg naar gekeken.
+
+![Ontwerp-Thijs](https://github.com/user-attachments/assets/56288ceb-e232-4618-b015-a52fdd131ed1)
+
+Hiervoor hebben we gekeken naar het eerste ontwerp dat Thijs kort in Figma had gemaakt, en daarop voortgebouwd. Zo ben ik eerst aan de slag gegaan met hoe we via GSAP animaties kunnen gebruiken om het verhaal op een passende manier te versterken, zonder dat het te vrolijk of speels wordt. In Figma heb ik dit verduidelijkt met rode tekst en lijnen om mijn ideeën voor de animaties visueel te maken. Een van de sterkere visuele animaties die ik heb bedacht was het uitgaan van een lamp op het moment dat de familie werd opgepakt. Door het scherm op dat moment plots zwart te maken, hoopte ik de gebruiker meer in het verhaal te trekken. Hierop kreeg ik ook positieve feedback.
+
+![animatie-figma](https://github.com/user-attachments/assets/4877fb9e-b235-4857-9d03-5fac532ffa17)
+
+Samen met Christian heb ik gekeken naar de fonts, omdat hij als leerdoel had om beter te leren vormgeven. Ik heb hem daarin geholpen met mijn CMD-kennis. Na wat testen zijn we uitgekomen op een combinatie van twee fonts: “Noto Serif” voor de titels en interface-elementen, en “Merienda” voor de teksten in de verhalen, om de persoonlijke toon wat meer te versterken. (aan het eind van ons project hebben we deze na feedback toch nog veranderd.)
+
+![font](https://github.com/user-attachments/assets/c4730b01-639e-46c1-bbc2-85d11dd6402f)
+
+Daarna hebben we gekeken hoe we dit verhaal konden verdelen onder elkaar, en tegelijkertijd generieker konden maken. We zijn samen nog een keer het verhaal doorgelopen en hebben gekeken of we het begin en einde generiek konden opzetten, zodat Atlas 4045 deze structuur later ook bij andere verhalen kan hergebruiken. Dit hebben we eerst op papier gedaan, en daarna kort in Figma uitgewerkt. Vervolgens zijn we apart verder gegaan met het bouwen van de animaties: Christian werkte aan het eerste deel, ik aan het laatste.
+
+![image](https://github.com/user-attachments/assets/7063c4d6-2299-4a6d-9373-c53db4a7c9ea)
+
+### GSAP Code
+Voor dat ik begon aan onze animatie had ik eerst nog een korte video serie op youtube bekeken over [GSAP-Scrolltrigger animaties](https://www.youtube.com/watch?v=WEky7V490Rs&list=PLMPgoZdlPumexxtvuPUB3TY7LExI1N_Xp&ab_channel=TheCodeCreative). Hierdoor begreep ik de basis veel beter en was het starten aan mijn eigen deel veel makkelijker.
+
+```js
+gsap.registerPlugin(ScrollTrigger);
+
+gsap.to(".square", {
+  x: 700,
+  duration:3,
+  // start when square2 is in view
+  // scrollTrigger: ".square2",
+  scrollTrigger: {
+    trigger: ".square",
+    // start: "top center", top cube, center view
+    start: "top 60%",
+    end: "top 40%",
+    // end: () => `+=${document.querySelector(".square").offsetHeight}`,
+    markers: true,
+    toggleClass: "red",
+  }
+})
+```
+
+Hiervoor ben ik begonnen bij het deel waar de lamp uitgaat en er tekst tevoorschijn komt. Dit heb ik eerst in een CodePen uitgewerkt, voordat ik het in onze repo zette. Ten eerste was er nog geen gelinkte pagina voor het adres, en daarnaast leek het ons praktischer om het later samen met Christian het aan zijn deel toe te voegen.
+
+![image](https://github.com/user-attachments/assets/f485c5d9-f639-490e-9033-ee8e397b784e)
+
+```js
+ScrollTrigger.create({
+  trigger: ".scene-2",
+  start: "top top",
+  end: "bottom top",
+  scrub: 4,
+  pin: ".lamp-container",
+  pinSpacing: false,
+  markers: true,
+  onUpdate: self => {
+    const swingCount = 4;
+    const swing = Math.sin(self.progress * Math.PI * 2 * swingCount) * 10;
+    gsap.set(".lamp", { rotation: swing });
+  }
+});
+```
+
+
+### Feedback  
+**Viktor – ma 26 mei**  
+- Probeer de Database te faken door het in een json zelf te zetten.
+- Makkelijker maken om tussen de huizen te navigeren. 
+
+---
+
+## Week 4
