@@ -34,6 +34,9 @@ Op het vlak van leerdoelen heb ik deze week alvast de GitHub opgezet voor ons te
 
 ![github-projects](https://github.com/user-attachments/assets/e0b6dd08-040f-4f98-9fd5-2f5370d36eb5)
 
+Na de GSAP-workshop had ik ook wat inspiratie opgezocht over wat je met scrollen kunt bereiken met GSAP. Ik had een aantal voorbeelden gevonden en deze ook als inspiratie gepresenteerd bij Ineke op vrijdag. [gsap scrolltrigger](https://codepen.io/isladjan/pen/abdyPBw)
+![GSAP-scrol](https://github.com/user-attachments/assets/fc8cbda5-dfe0-4081-a478-3bf8f9c463f2)
+
 
 ### GSAP-workshop  
 Deze week volgde ik ook de eerste GSAP-workshop bij Sanne, die werd gegeven bij FDND. We leerden de basisprincipes zoals .to(), .from() en het gebruik van timelines. De workshop hielp me om de basis goed te begrijpen door een paar oefeningen in een CodePen die al waren opgezet, maar ook doordat we leerden hoe je technieken kunt opzoeken in de GSAP-docs. Dit gaf mij een goede start in hoe we animaties kunnen inzetten voor scrollytelling en visueel betekenisvolle overgangen.
@@ -49,3 +52,44 @@ Deze week volgde ik ook de eerste GSAP-workshop bij Sanne, die werd gegeven bij 
 - Denk na over koppeling met de fysieke wereld, bijvoorbeeld via QR-codes.
 
 ---
+
+## Week 2
+
+### Voortgang  
+Deze week stond in het teken van het verbeteren van ons ontwerp en de eerste uitwerkingen in ontwerp en code. Mischa en ik begonnen maandag met het opzetten van een nieuwe repo, omdat we gebruik wilden maken van Liquid en een duidelijke structuur wilden aanbrengen in onze setup. Zo konden we daarna makkelijker samenwerken en bleef het project professioneel en overzichtelijk. We kozen ervoor om de repo van het vak API te clonen en daar aanpassingen op te doen.
+
+Na het gesprek met Declan heb ik ook kort de Geolocation API getest in een CodePen. Dit was vrij eenvoudig, maar hebben we uiteindelijk niet toegepast in het eindresultaat, omdat er geen tijd meer voor was en deze taak rond de straatweergave bij Thijs lag.
+
+![geolocation](https://github.com/user-attachments/assets/815fabd7-20f5-455f-9db3-5bef4daaa826)
+
+Na de GSAP-workshop op dinsdag ben ik gestart met het bouwen van de header en de sidebar voor het filteren van straten. Hieraan werd later ook een kaart gekoppeld.
+
+![header](https://github.com/user-attachments/assets/b27b2982-fcc3-4c86-9700-3019e48356c7)
+
+Daarnaast heb ik de variabelen in de code opgezet, zoals font-sizes en kleuren. Helaas zijn deze niet door iedereen in het team overgenomen, maar ik heb ze zelf wel consequent gebruikt.
+
+![var](https://github.com/user-attachments/assets/2b3ed41d-e770-4632-afbd-4744856e0acf)
+
+### GSAP-workshop 2
+De tweede GSAP-workshop van Cyd ging wat dieper in op GSAP-technieken. Het waren vooral muisgerelateerde opdrachten, zoals het veranderen van de kleur van een button op basis van waar je over de button hovert. Deze opdrachten waren wat lastiger en er kwam ook wat reguliere JavaScript bij kijken.
+
+![GSAP-button](https://github.com/user-attachments/assets/9781e831-c95d-42c2-88dd-4d3561a2eeae)
+
+### Feedback  
+**Declan – ma 19 mei**  
+- Ons idee is niet makkelijk uitbreidbaar.
+- Kijken of je geolocation kan gebruik om door de straat te lopen (scrollen)
+
+**Vasilis - do 22 mei**
+- Werk een kort en een uitgebreid verhaal uit, om de uitersten te testen.
+
+**Bert & Joost – ma 23 mei**'
+- Content in de juist tijd plaatsen (passend svg gebruiken)
+- Let op kleurgebruik dat het niet te vrolijk wordt.
+- Denk na over de integratie met de echte locaties (bv. stolpersteine)
+
+De belangerijkste feedback die ik hier heb meegenomen is het uiterste te nemen wat vasilis zei en heb toen 2 verhalen uitgewerkt in de docs. de week hierna hebben gekozen om eerst het lange verhaal uit te werken en hebben op het laatst het korte verhaal gebruikt voor de generiekere versie. 
+
+---
+
+## Week 3
