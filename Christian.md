@@ -502,7 +502,7 @@ gsap
 [version 4](https://codepen.io/TheDevHand/pen/gbpoBrw)
 
 
-## herkansing
+## Herkansing
 
 We hebben voor de herkansing heel wat feedback gekregen. De belangrijkste problemen waren als volgt:
  
