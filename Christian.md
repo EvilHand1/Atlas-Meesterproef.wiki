@@ -510,7 +510,9 @@ We hebben voor de herkansing heel wat feedback gekregen. De belangrijkste proble
 2. De flow van de site moet beter.
 3. De toegankelijkheid moet beter.
 
-Deze punten heb ik geprobeerd te verbeteren.
+Deze punten heb ik geprobeerd te verbeteren. Ik was begonnen met door de site heen te gaan en eigenlijk te kijken naar wat nou problemen waren qua toegankelijkheid en stijling en flow wat ik zou willen verbeteren en ik heb dat opgeschreven en screenshots gemaakt en een beetje mijn ideeën opgeschreven
+
+![Herkansing meesterproef](https://github.com/user-attachments/assets/e3fda2c1-e3fa-4641-b320-dc5bcf442bfe)
 
 ### Toegankelijkheid
 
@@ -555,3 +557,8 @@ Voorderest kun je via de homepage naar elke straat doormiddel van de kaart, de k
 Op streetpage kun je nu handmatig door de huizen scrollen. Wil je wisselen van straat kun je dat doen door de header bovenin de pagina.
 
 Op de detailpage staan er bovenaan geen knoppen, wederom kun je doormiddel van de header terug naar de originele straat. Onderaan staan wel knoppen. Eentje om terug te keren naar de homepage, eentje om weer naar de top van de pagina te gaan en als laatste een knop om terug te keren naar de straat waar je vandaan komt.
+
+
+
+
+
