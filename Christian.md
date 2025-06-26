@@ -500,3 +500,58 @@ gsap
 [version 3](https://codepen.io/TheDevHand/pen/zxGEqdr)
 
 [version 4](https://codepen.io/TheDevHand/pen/gbpoBrw)
+
+
+## herkansing
+
+We hebben voor de herkansing heel wat feedback gekregen. De belangrijkste problemen waren als volgt:
+ 
+1. De site ziet eruit alsof het 2 stijlen door elkaar heen zijn.
+2. De flow van de site moet beter.
+3. De toegankelijkheid moet beter.
+
+Deze punten heb ik geprobeerd te verbeteren.
+
+### Toegankelijkheid
+
+Ik ben begonnen met de toegankelijkheid te verbeteren. Dit heb ik gedaan door reduced motion aan te zetten en te testen en ook het toetsenbord te gebruiken en overal doorheen te tabben.
+
+Beginnend met reduced motion aan te zetten kwam ik er al heel snel achter dat alle animaties het nog deden en dat dat niet de bedoeling is. Dit was redelijk makkelijk op te lossen door alle animaties in een if statement te zetten die checked op reduced motion. Hierdoor kwamen er wel problemen in de stijling, voornamelijk heel veel grote gaten tussen de stukken content.Dit heb ik opgelost door in css een mediaquery te gebruiken die checked op reduced motion en hier heb ik de leegte vermindert en ook een paar afbeeldingen verplaatst voor betere stilstaande scenes. Als de gebruiker een screenreader gebruikt, leest hij niet meer alle plaatjes op.
+
+Op de straat pagina gaan de huizen automatisch voorbij, dit gebeurd niet met reduced motion of op de telefoon. Mocht je besluiten door de website heen te tabben, krijg je nu een visuel effect als je focussed of hovert op een huis. Het huis wordt groter en de tekst er boven krijgt ook een nieuw visueel effect, ook stopt het automatische scrollen. Als de gebruiker een screenreader gebruikt, leest hij niet de huizen op.
+
+Op de homepage heb ik ook een visuel effect toegevoegd voor het tabben.
+
+### Stijl
+
+De stijl van de website moest meer samenhangend worden. Dit heb ik geprobeerd te doen door elementen vaker terug te laten komen.
+
+Beginnend op de homepage krijg je een introductie te zien met een donkere knop met een oranje kleur, beide de knop en de kleur kwamen nooit terug op andere pagina's. Dit komt nu wel terug, op de homepage heb je aan de zijkant de straten staan, deze knoppen zijn nu dezelfde stijl als de introductie knoppen. In deze knoppen staan ook 5 huizen op een rij, zodat het visueel meer op een straat lijkt en de huizen uit de andere pagina's ook weer terug komen op deze.
+
+Tevens heb ik de kaart verandert van kleur, zodat beide de lichte en de donkere kleur overeen komen met de rest van de website. Als laatste heb ik het kopje uitgewerkte verhalen weggehaald, hier zijn meerdere redenen voor die je kunt lezen bij het kopje flow.
+
+Op de streetpage heb ik ook meerdere dingen verandert. Als de lichten van de huizen uitgaan wordt het niet meer compleet zwart, inplaats daarvan worden ze donker grijs zodat je nog steeds goed de ramen kan zien maar nog wel het effect behoudt. Ook heb ik de knoppen van de homepage weer terug gehaald, deze omringen nu het adres en de familie naam. Als laatste heb ik wolken toegevoegd, deze komen terug op de detailpage en ik vind dat het ook een mooi effect geeft op deze pagina om het wat het wat voller te laten lijken.
+
+Op de detailpage heb ik niet veel aangepast. De knoppen komen weer terug, dit keer onderaan de pagina in een drietal: terug naar de homepage, terug naar boven, terug naar de streetpage.
+
+Op de streetpage heb ik nog 1 ding toegevoegd. Mocht het zo zijn dat een van de verhalen speciaal is uitgewerkt dan komt er een duif naast het huis te vliegen en komt er boven het adres de tekst "Uitgelicht" te staan in de accent kleur die in tegenstelling tot de rest van de tekst, juist wit wordt als de gebruiker eroverheen hovert.
+
+
+### Flow
+
+Het laatste feedback punt is dat de flow niet goed is. Hier ben ik het helemaal eens.
+
+Dit heb ik opgelost door op de homepage de 'uitgelichte verhalen' weg te halen. Hier heb ik meerdere redenen voor.
+
+1. Ik snap waarom je speciaal uitgelichte verhalen zou willen laten zien op de homepage zodat die verhalen meer bezoekers krijgen, maar ik vind dat je mensen niet moet sturen op een rouw website, tenminste niet richting de meest speciale verhalen.
+2. Ik vind dat als je een sectie uitgelichte verhalen wilt hebben dan moet je juist verwijzen naar verhalen die weinig bekeken worden. Ik vind dit beter, omdat niemand vergeten mag worden en op deze manier krijgen die verhalen misschien en hopelijk de aandacht die ze verdienen.
+3. Ook vind ik het moeilijk om de sectie te plaatsen, als je iets wilt uitlichten is het het mooist om het bovenaan de website te hebben, maar in mijn mening is de kaart een heel belangrijk gedeelte van de homepage en het verhaal wat we willen vertellen in de website. En door het bovenaan te zetten moet de gebruiker scrollen om de volledige kaart te zien, wat dat verhaal misschien onderbreekt want er zijn genoeg gebruikers die gaan niet scrollen.
+4. Daar tegenover vind ik het ook niet mooi als de sectie onderaan staat, want je wilt er aandacht op focussen. Als het vergeten verhalen zijn wil je juist dat de gebruiker het snel ziet en dat zelfde argument kun je gebruiken voor gedetailleerde verhalen.
+
+Ik zat met het stukje uitgelichte verhalen dus vast en ik heb het uiteindelijk besloten weg te halen, om de reden dat het er beter niet kan zijn dan slecht er kan zijn.
+
+Voorderest kun je via de homepage naar elke straat doormiddel van de kaart, de knoppen aan de zijkant of de header bovenin de pagina.
+
+Op streetpage kun je nu handmatig door de huizen scrollen. Wil je wisselen van straat kun je dat doen door de header bovenin de pagina.
+
+Op de detailpage staan er bovenaan geen knoppen, wederom kun je doormiddel van de header terug naar de originele straat. Onderaan staan wel knoppen. Eentje om terug te keren naar de homepage, eentje om weer naar de top van de pagina te gaan en als laatste een knop om terug te keren naar de straat waar je vandaan komt.
